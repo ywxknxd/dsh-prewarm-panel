@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin prewarm",
+    "description": "Download a plugin into the local cache without blocking a conversation, then install it in seconds.",
+    "detail": "docs/DETAIL.md"
+  }
+}

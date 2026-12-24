@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件预热舱",
+    "description": "先把插件下到本地缓存（不占对话），再点安装，只花几秒。",
+    "detail": "docs/DETAIL.md"
+  }
+}

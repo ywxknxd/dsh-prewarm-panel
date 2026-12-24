@@ -1,0 +1,4 @@
+# @local/dsh-prewarm-panel — the sidebar entry and its page.
+- insert:
+    - id: prewarm-panel
+      name: '@local/dsh-prewarm-panel'
