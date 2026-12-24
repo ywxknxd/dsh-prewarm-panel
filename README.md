@@ -6,6 +6,10 @@ DSH 装插件走的是 `pnpm add`，它会一直握着 profile `package.json` �
 
 这个插件把慢的那一半挪出宿主：下载在独立进程里跑，只写 pnpm 内容寻址缓存；等包全部下好，再由 DSH 原来的安装流程做本地链接，写锁只被占 1–3 秒。
 
+![插件预热舱实机界面](docs/images/00-real-ui.png)
+
+*实机界面：市场搜索、下载表单、自动安装开关与预热任务栏。*
+
 ![侧栏入口与市场搜索](docs/images/01-sidebar-market.png)
 
 ## 功能
